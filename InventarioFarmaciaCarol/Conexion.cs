@@ -8,11 +8,10 @@ namespace FarmaciaCarol
 
         public Conexion()
         {
-            // Ajusta el server si lo necesitas (ej: "YAFRE-23\\SQLEXPRESS")
-            _connectionString = @"Server=.;Database=FarmaciaInventario;Trusted_Connection=True;TrustServerCertificate=True;";
+            _connectionString =
+                @"Server=YAFRE-23\SQLEXPRESS;Database=FarmaciaInventario;Trusted_Connection=True;TrustServerCertificate=True;";
         }
 
-        // Nombre público GetConnection() — usado por todo el proyecto
         public SqlConnection GetConnection()
         {
             return new SqlConnection(_connectionString);
