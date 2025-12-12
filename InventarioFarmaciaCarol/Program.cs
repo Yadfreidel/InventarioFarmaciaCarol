@@ -33,10 +33,7 @@ namespace FarmaciaCarol
                         case "3": RegistrarVenta(); break;
                         case "4": Reportes(); break;
                         case "5": ConsultasRapidas(); break;
-                        case "6": MenuUsuarios(); break;
-                        case "7": MenuConfiguracion(); break;
-                        case "8": salir = true; break;
-
+                        case "6": salir = true; break; // ← Ajustado (6 ahora es salir)
                         default:
                             Console.ForegroundColor = ConsoleColor.Red;
                             Console.WriteLine("Opción no válida.");
@@ -62,7 +59,7 @@ namespace FarmaciaCarol
         }
 
         // ================================
-        // MENU PRINCIPAL PROFESIONAL
+        // MENU PRINCIPAL
         // ================================
         static void MostrarMenuPrincipal()
         {
@@ -82,9 +79,7 @@ namespace FarmaciaCarol
             Console.WriteLine(" 3. Registrar Venta");
             Console.WriteLine(" 4. Reportes");
             Console.WriteLine(" 5. Consultas rápidas");
-            Console.WriteLine(" 6. Gestión de Usuarios");
-            Console.WriteLine(" 7. Configuración del sistema");
-            Console.WriteLine(" 8. Salir");
+            Console.WriteLine(" 6. Salir");   // ← 6 ahora es salir
             Console.ResetColor();
 
             Console.WriteLine();
@@ -346,7 +341,7 @@ namespace FarmaciaCarol
         }
 
         // ================================
-        // CONSULTAS RÁPIDAS (VACÍO POR AHORA)
+        // CONSULTAS RÁPIDAS (VACÍO)
         // ================================
         static void ConsultasRapidas()
         {
@@ -358,40 +353,7 @@ namespace FarmaciaCarol
             Console.WriteLine("4. Volver");
             Console.Write("Opción: ");
 
-            Console.ReadLine(); // Lógica se agregará luego
-        }
-
-        // ================================
-        // GESTIÓN DE USUARIOS (VACÍO)
-        // ================================
-        static void MenuUsuarios()
-        {
-            Console.Clear();
-            Console.WriteLine("=== GESTIÓN DE USUARIOS ===");
-            Console.WriteLine("1. Crear usuario");
-            Console.WriteLine("2. Cambiar contraseña");
-            Console.WriteLine("3. Cambiar rol");
-            Console.WriteLine("4. Eliminar usuario");
-            Console.WriteLine("5. Volver");
-            Console.Write("Opción: ");
-
-            Console.ReadLine(); // Lógica futura
-        }
-
-        // ================================
-        // CONFIGURACIÓN DEL SISTEMA (VACÍO)
-        // ================================
-        static void MenuConfiguracion()
-        {
-            Console.Clear();
-            Console.WriteLine("=== CONFIGURACIÓN DEL SISTEMA ===");
-            Console.WriteLine("1. Cambiar colores");
-            Console.WriteLine("2. Respaldar base de datos");
-            Console.WriteLine("3. Estadísticas generales");
-            Console.WriteLine("4. Volver");
-            Console.Write("Opción: ");
-
-            Console.ReadLine(); // Lógica futura
+            Console.ReadLine();
         }
     }
 }
